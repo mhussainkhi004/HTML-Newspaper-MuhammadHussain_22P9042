@@ -1,0 +1,421 @@
+<!-- 
+    HTML Newspaper Recreation - Azad Daily
+    Assignment 1 - Web Technologies (CS-4070)
+    
+    Description: Recreation of a pre-1990 Urdu newspaper using HTML only
+    Original Newspaper: Azad (1st November 1970)
+    Student: Muhammad Hussain | Roll No: 22P-9042
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding for proper text display -->
+    <meta charset="UTF-8">
+    <!-- Responsive viewport settings -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title displayed in browser tab -->
+    <title>Azad - Daily Newspaper</title>
+</head>
+<!-- Body with beige background color to simulate old newspaper -->
+<body style="margin: 0; padding: 10px; background-color: #f5f5dc;">
+
+    <!-- MASTHEAD SECTION: Main Headline and Newspaper Name Box -->
+    <header>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <!-- Main Headline -->
+                <td style="background-color: #000000; color: #ffffff; padding: 20px; text-align: center; border: 3px solid #000000; width: 75%;">
+                    <h1 style="font-size: 36px; margin: 0; font-weight: bold;">
+                        Poland’s Deputy Foreign Minister has been killed in Karachi.
+                    </h1>
+                    <p style="margin: 10px 0 0 0; font-size: 12px; border-top: 1px solid #ffffff; padding-top: 8px; line-height: 1.4;">
+                        The President of Poland narrowly escaped. The Deputy Director of Intelligence and a photographer were killed, and 18 people were injured.
+                    </p>
+                </td>
+                <!-- Newspaper Name Box -->
+                <td style="width: 25%; padding: 0; vertical-align: top;">
+                    <div style="background-color: #000000; color: #ffffff; padding: 40px 20px; text-align: center; border: 3px solid #000000; height: 100%;">
+                        <h2 style="font-size: 72px; margin: 0; font-weight: bold; font-style: italic;">
+                            AZAD
+                        </h2>
+                    </div>
+                    <p style="margin: 5px 0; font-size: 11px; text-align: center; border: 1px solid #000000; padding: 5px;">
+                        1st November 1970 | Vol. 1, No. 1 | Price: RS 5
+                    </p>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <!-- MAIN CONTENT SECTION: Top Story with Images and Article -->
+    <section style="margin-top: 10px;">
+        <h2 style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">Main Article</h2>
+        <article style="border: 2px solid #000000;">
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <!-- Left Column: Small image and text -->
+                <td style="width: 15%; vertical-align: top; border-right: 2px solid #000000; padding: 10px;">
+                    <!-- Image Placeholder 1 -->
+                    <figure style="margin: 0 0 10px 0;">
+                        <img src="images/Deputy_Foreign_Minister.jpg" alt="Deputy_Foreign_Minister" style="width: 100%; height: 150px; border: 2px solid #000000; background-color: #cccccc; display: block;">
+                        <figcaption style="font-size: 9px; font-style: italic; text-align: center; margin-top: 5px;">
+                            Deputy Foreign Minister of Poland
+                        </figcaption>
+                    </figure>
+                    
+                    <h3 style="font-size: 16px; font-weight: bold; margin: 10px 0; text-align: center; border-bottom: 2px solid #000000; padding-bottom: 5px;">
+                        Feroze had forcibly taken possession of the car keys; he was not on duty.
+                    </h3>
+                    
+                    <p style="font-size: 11px; line-height: 1.4; text-align: justify; margin: 5px 0;">
+                        Karachi 1st November-There were unconfirmed re ports that the driver of the truck shouted slogans when he was arrested. Some witnesses were reported to have heard the driver, identified as Mo hammed Feroze, say that he had completed his mission. However, there is no confirma tion of the reports.
+                    </p>
+                </td>
+                
+                <!-- Middle Column: Large image -->
+                <td style="width: 35%; vertical-align: top; border-right: 2px solid #000000; padding: 10px;">
+                    <!-- Image Placeholder 2: Main Photo -->
+                    <figure style="margin: 0 0 10px 0;">
+                        <img src="images/Burial.jpg" alt="Burial" style="width: 100%; height: 400px; border: 2px solid #000000; background-color: #cccccc; display: block;">
+                        <figcaption style="font-size: 10px; text-align: center; font-style: italic; margin-top: 5px;">
+                            The body of Poland’s Deputy Foreign Minister is being taken out of the ambulance and being placed onto the aircraft.
+                        </figcaption>
+                    </figure>
+                </td>
+                
+                <!-- Right Column: Article text -->
+                <td style="width: 35%; vertical-align: top; border-right: 2px solid #000000; padding: 10px;">
+                    <h2 style="font-size: 18px; font-weight: bold; margin: 0 0 10px 0; line-height: 1.3; text-align: justify;">
+                        A PIA baggage vehicle rammed into the line of people who had come to receive guests.
+                    </h2>
+                    <h3 style="font-size: 16px; font-weight: bold; margin: 10px 0; text-align: center; border-bottom: 2px solid #000000; padding-bottom: 5px;">
+                        After the accident, chaos broke out at the airport and panic spread.
+                    </h3>
+                    
+                    <p style="font-size: 11px; line-height: 1.5; text-align: justify; margin: 5px 0;">
+                        KARACHI, Pakistan, Nov. 1 — A Polish Deputy Foreign Minister, Zygfryd Wolniak, and three Pakistanis were killed today at Karachi International Airport when an airline van ran into a reception line formed to welcome the Polish President, Marshal Marian Spychalski, here. Also injured in the incident were the Polish Ambassador to Pakistan, Alojzy Bartoszek, and the Polish Consul General in Karachi, W. Duda. There were unconfirmed reports that the driver of the truck shouted slogans when he was arrested. Some witnesses were reported to have heard the driver, identified as Mohammed Feroze, say that he had completed his mission. However, there is no confirmation of the reports. The mishap occurred shortly after Marshal Spychalski’s arrival here from Islamabad, Pakistan’s new capital, for the final stop in a five-day state visit to the country.
+
+                        The van, belonging to Pakistan International Airlines, was said to have emerged from behind the visiting aircraft and, after making a sharp turn, sped toward the line of officials and guests who had gathered on the tarmac to greet the Polish leader. Before those present could react, the vehicle ploughed into the group, dragging several persons under its wheels and scattering others across the reception area. Panic and confusion followed as security personnel and airport staff rushed to the scene to assist the injured and remove the dead. The Polish President, who had been only a few yards away and was narrowly missed, was immediately escorted to safety inside the airport lounge.
+
+                        The three Pakistani victims were identified as Chaudhri Mohammed Nazir, Deputy Director of the Intelligence Bureau, and two government photographers attached to official information services. The sudden tragedy cast a shadow over the Polish President’s visit, leading to the cancellation of all remaining engagements in Karachi. President Spychalski remained at the airport for several hours before departing for home later in the afternoon, accompanied by his entourage and the body of the slain Polish minister.
+
+                        Authorities said an immediate investigation had been ordered into how the vehicle was able to approach the reception line at high speed despite security arrangements for the visiting head of state. Early reports suggested that the driver, a PIA employee, may have acted deliberately, possibly in an attempt to assassinate the Polish President, though officials declined to comment on motive pending inquiry. The incident, unprecedented in the annals of diplomatic visits to Pakistan, sent shock waves through official circles and was expected to have serious repercussions for airport security procedures and the conduct of state ceremonies in the future.
+                    </p>
+                    
+                    <!-- Casualties List: Key victims in the incident -->
+                    <h4 style="font-size: 12px; font-weight: bold; margin: 10px 0 5px 0; border-top: 1px solid #000000; padding-top: 8px;">Casualties:</h4>
+                    <ul style="font-size: 11px; line-height: 1.5; margin: 5px 0; padding-left: 20px;">
+                        <li>Zygfryd Wolniak - Polish Deputy Foreign Minister (killed)</li>
+                        <li>Chaudhri Mohammed Nazir - Deputy Director Intelligence Bureau (killed)</li>
+                        <li>Two government photographers (killed)</li>
+                        <li>18 others injured including diplomats</li>
+                    </ul>
+                    
+                    
+                    
+                    
+                    
+                   
+                </td>
+                
+                <!-- Far Right Column: Governor and hospital images -->
+                <td style="width: 15%; vertical-align: top; padding: 0;">
+                    <!-- Image Placeholder 3 -->
+                    <figure style="margin: 0;">
+                        <img src="images/Prayer.jpg" alt="Prayer" style="width: 100%; height: 180px; border: 2px solid #000000; background-color: #cccccc; display: block;">
+                        <figcaption style="font-size: 9px; font-style: italic; text-align: center; margin-top: 5px;">
+                            The Governor of Sindh, Lieutenant General, is offering prayers (Fatiha) at Jinnah Hospital for those who were killed in the accident.
+                        </figcaption>
+                    </figure>
+                    
+                    <!-- Image Placeholder 4 -->
+                    <figure style="margin: 10px 0 0 0;">
+                        <img src="images/hospital.jpg" alt="hospital" style="width: 100%; height: 180px; border: 2px solid #000000; background-color: #cccccc; display: block;">
+                        <figcaption style="font-size: 9px; font-style: italic; text-align: center; margin-top: 5px;">
+                            The injured people are being brought to the hospital.
+                        </figcaption>
+                    </figure>
+                </td>
+            </tr>
+        </table>
+        <!-- End of main article -->
+        </article>
+    </section>
+
+    <!-- ========================================================================
+         SECONDARY SECTIONS: Additional News Stories in Box Layout
+         Layout: Multi-row table with different column widths
+         - Row 1: Box 1 (33%), Box 2 (20%), Box 3 (47% - spans 2 rows)
+         - Row 2: Box 4 (33%), Box 5 (20%), [Box 3 continues]
+         Uses: rowspan for vertical spanning, nested tables
+    ========================================================================= -->
+    <section style="margin-top: 15px;">
+        <!-- Outer table for multi-row layout -->
+        <table style="width: 100%; border-collapse: collapse;">
+            <!-- ROW 1: First three boxes -->
+            <tr>
+                <!-- BOX 1: Conspiracy Theory Article (33% width) -->
+                <td style="width: 33%; vertical-align: top; padding-right: 5px;">
+                    <div style="border: 2px solid #000000;">
+                        <!-- Box 1 Headline -->
+                        <h2 style="background-color: #ffffff; border-bottom: 2px solid #000000; padding: 8px; margin: 0; font-size: 16px; font-weight: bold; text-align: center;">
+                            Was the accident the result of a conspiracy?
+                        </h2>
+                        <h3 style="font-size: 16px; font-weight: bold; margin: 10px 0; text-align: center; border-bottom: 2px solid #000000; padding-bottom: 5px;">
+                       The driver was shouting, ‘The mission of my life has been accomplished,’ along with slogans of ‘Long live Islam’ and ‘Death to socialism.’ Feroze was a member of a subsidiary organization of Jamaat-e-Islami.
+                    </h3>
+                        
+                        <!-- Box 1 Content: Analysis of conspiracy theories -->
+                        <div style="padding: 10px;">
+                            <p style="font-size: 11px; line-height: 1.5; text-align: justify; margin: 5px 0;">
+                                Was the Karachi airport tragedy merely an accident, or the result of a deeper conspiracy? Contemporary reports and later investigations strongly suggested that the act was deliberate and ideologically motivated rather than accidental. Witnesses stated that the driver, Mohammed Feroze Abdullah, shouted slogans such as “Long live Islam” and “Death to socialism,” and declared that “the mission of my life has been accomplished” after mowing down the Polish delegation. Evidence showed that Feroze was an anti-communist religious extremist who believed socialism to be hostile to Islam and had intentionally targeted the visiting Polish President, Marshal Marian Spychalski, whom he regarded as a socialist leader. His links with Islamist circles at Karachi airport and association with Jamaat-e-Islami-aligned labour groups further fueled suspicions of political influence, although no organized conspiracy was legally proven. Investigators ultimately concluded that while the attack was planned and deliberate, it was carried out by Feroze as an individual act shaped by the intense anti-socialist religious rhetoric prevalent in Pakistan’s political climate during the 1970 election period.
+                            </p>
+                            
+                        </div>
+                    </div>
+                </td>
+                
+                <!-- BOX 2: BBC News Column (20% width) -->
+                <td style="width: 20%; vertical-align: top; padding-right: 5px; padding-left: 5px;">
+                    <div style="border: 2px solid #000000;">
+                        <!-- BBC Logo/Header -->
+                        <div style="background-color: #ffffff; border-bottom: 2px solid #000000; padding: 15px; text-align: center;">
+                            <div style="width: 60px; height: 60px; border: 3px solid #000000; border-radius: 50%; margin: 0 auto 10px auto; display: flex; align-items: center; justify-content: center;">
+                                <h3 style="margin: 0; font-size: 24px; font-weight: bold;">BBC</h3>
+                            </div>
+                            <p style="margin: 0; font-size: 10px; line-height: 1.3;">
+                                British Broadcasting Corporation International News Service
+                            </p>
+                        </div>
+                        
+                        <!-- BBC News Content -->
+                        <div style="padding: 10px; background-color: #f5f5f5;">
+                            <p style="font-size: 10px; line-height: 1.4; text-align: justify; margin: 5px 0;">
+                                Regarding the accident that occurred at Karachi airport, a BBC correspondent reported an eyewitness account stating that the driver of the PIA vehicle deliberately ran the vehicle over the guests. At the time of the incident, he was shouting slogans against communism.
+                            </p>
+                             <h4 style="font-size: 12px; font-weight: bold; margin: 0 0 5px 0;">Now he will keep waiting for his father forever.</h4>
+                            <p style="font-size: 10px; line-height: 1.4; text-align: justify; margin: 5px 0;">
+                                Regarding the accident at Karachi airport, contemporary reports cast serious doubt on the claim that it was merely a mishap. A BBC correspondent, citing eyewitness accounts from the reception line, reported that the driver of the Pakistan International Airlines vehicle deliberately steered into the assembled guests rather than losing control. Witnesses stated that he shouted anti-communist and religious slogans while carrying out the act, reinforcing the view that the attack was ideologically motivated. Later investigations also found the vehicle to be mechanically sound, ruling out brake or steering failure and strengthening the conclusion of deliberate intent. The tragedy not only claimed the lives of senior officials and journalists but also left families shattered; among the victims was a government photographer whose young son had accompanied him to the airport and watched helplessly as his father was struck down — a loss that meant the child would now keep waiting for his father forever.
+                            </p>
+                            
+                        </div>
+                    </div>
+                </td>
+                
+                <!-- Box 3: U-TURN Article (SPANS 2 ROWS VERTICALLY) -->
+                <td rowspan="2" style="width: 47%; vertical-align: top; padding-left: 5px;">
+                    <div style="border: 2px solid #000000;">
+                        <!-- Box 3 Headline: U-Turn story -->
+                        <h2 style="background-color: #ffffff; border-bottom: 2px solid #000000; padding: 10px; margin: 0; font-size: 20px; font-weight: bold; text-align: center;">
+                            The vehicle made a <span style="font-size: 24px;">U-TURN</span> and ran over more than twenty people as it passed
+                        </h2>
+                        <h3 style="font-size: 16px; font-weight: bold; margin: 10px 0; text-align: center; border-bottom: 2px solid #000000; padding-bottom: 5px;">
+                        Three blood-soaked bodies were tangled in the vehicle’s wheels.
+                    </h3>
+                        
+                        <!-- Box 3 Content: Multi-column layout -->
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <tr>
+                                <!-- Left Column: Text + Large Image -->
+                                <td style="width: 35%; vertical-align: top; border-right: 2px solid #000000; padding: 10px;">
+                                    <h3 style="font-size: 16px; font-weight: bold; margin: 10px 0; text-align: center; border-bottom: 2px solid #000000; padding-bottom: 5px;">
+                        The TV cameraman is in critical condition.
+                    </h3>
+                                    <p style="font-size: 10px; line-height: 1.4; text-align: justify; margin: 5px 0;">
+                                        The television cameraman who had been filming the reception ceremony was among those struck by the speeding vehicle and was reported to be in critical condition. Severely injured and unconscious, he was rushed to hospital as medical teams fought to save his life. His camera, still lying shattered on the tarmac beside other debris, stood as a stark reminder of how the joyous welcome had turned into a scene of devastation within seconds.
+                                    
+                                    <!-- Large Image Placeholder -->
+                                    
+                                </td>
+                                
+                                <!-- Right Columns: Multi-column text -->
+                                <td style="width: 65%; vertical-align: top; padding: 10px;">
+                                    <table style="width: 100%; border-collapse: collapse;">
+                                        <tr>
+                                            <!-- Column 1 -->
+                                            <td style="width: 50%; vertical-align: top; padding-right: 8px;">
+                                                <p style="font-size: 10px; line-height: 1.4; text-align: justify; margin: 5px 0;">
+                                                    The vehicle suddenly emerged from behind the aircraft and, to the horror of those assembled, made a sharp U-turn before accelerating straight into the reception line. At great speed it ploughed through the tightly gathered officials, journalists, photographers and guests who had been waiting only moments earlier to greet the visiting Polish President. Witnesses later said there was no sign of confusion or mechanical failure; the van appeared deliberately steered toward the densest part of the crowd. It ran over more than twenty people as it passed, hurling some aside and dragging others beneath its wheels, while screams of alarm replaced the music and ceremonial greetings that had filled the air seconds before.
+
+The impact was devastating. Several victims were knocked down and crushed instantly, while others were flung across the tarmac amid shattered cameras, torn garlands and scattered documents. When the vehicle finally lurched to a halt, three blood-soaked bodies were found grotesquely tangled in its wheels and undercarriage, their clothing caught in the metal framework. Survivors stood frozen in shock, unable at first to comprehend how a moment of diplomatic welcome had transformed into a scene of sudden carnage. Airport staff and security personnel rushed forward, pulling the injured free and carrying them toward waiting vehicles as cries for doctors and ambulances echoed across the runway.
+                                                </p>
+                    
+                                            </td>
+                                            
+                                            <!-- Column 2 -->
+                                            <td style="width: 50%; vertical-align: top; border-left: 1px solid #000000; padding-left: 8px;">
+                                                <p style="font-size: 10px; line-height: 1.4; text-align: justify; margin: 5px 0;">
+                                                    Only minutes earlier, the gathering had been orderly and celebratory: dignitaries aligned in welcome formation, photographers preparing their lenses, and television cameramen adjusting their equipment to record the historic visit. The violent intrusion of the van shattered that calm completely. Shoes lay abandoned where people had fallen, cameras lay broken on the concrete, and dark stains spread across the reception area. Many of the injured were trampled in the confusion that followed, as those still standing struggled either to flee or to help the fallen. Later reports confirmed that the vehicle had rammed directly into the VIP reception line during the official ceremony, turning what had been intended as a symbol of international friendship into one of the most shocking tragedies ever to occur during a state visit in Pakistan.
+
+In the stunned aftermath, the magnitude of the disaster became clear: senior officials lay dead or dying, journalists who had come to record the occasion were among the casualties, and families waiting beyond the barriers watched in helpless terror. The tarmac, moments before a place of welcome, had become a field of grief and devastation, marked by twisted metal, scattered belongings and the motionless forms of those who would never rise again.
+                                                </p>
+                                    
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    
+                                    <!-- Box 3 Bottom: Emergency camp image and text -->
+                                    <div style="border-top: 2px solid #000000; margin-top: 10px; padding-top: 10px;">
+                                        <h3 style="font-size: 16px; font-weight: bold; margin: 10px 0; text-align: center; border-bottom: 2px solid #000000; padding-bottom: 5px;">
+                        An incident of the century.
+                    </h3>
+                                        <p style="font-size: 10px; line-height: 1.4; text-align: justify; margin: 5px 0;">
+                                            In the stunned aftermath, the magnitude of the disaster became clear: senior officials lay dead or dying, journalists who had come to record the occasion were among the casualties, and families waiting beyond the barriers watched in helpless terror. The tarmac, moments before a place of welcome, had become a field of grief and devastation, marked by twisted metal, scattered belongings and the motionless forms of those who would never rise again.
+                                        </p>
+                                        <figure style="margin: 10px 0;">
+                                        <img src="images/emergency-camp.jpg" alt="emergency camp" style="width: 100%; height: 280px; border: 2px solid #000000; background-color: #333333; display: block;">
+                                        <figcaption style="font-size: 9px; text-align: center; font-style: italic; margin-top: 5px;">
+                                            An emergency camp has been set up at the airport
+                                        </figcaption>
+                                    </figure>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+            
+            <!-- ROW 2: Two boxes (Box 4 and Box 5) - Box 3 spans from Row 1 -->
+            <tr>
+                <!-- BOX 4: Nigharshat Publishers (33% width) -->
+                <td style="width: 33%; vertical-align: top; padding-right: 5px;">
+                    <div style="border: 2px solid #000000;">
+                        <!-- Box 4 Headline -->
+                        <h4 style="text-align: center; font-size: 10px; line-height: 1.3; margin: 0; padding: 5px;">
+                            The monarchy's historical, intellectual, and ideological brilliance fulfills all the requirements of international standards.
+                        </h4>
+
+                        <h2 style="background-color: #000000; color: #ffffff; border-bottom: 2px solid #000000; padding: 10px; margin: 0; font-size: 18px; font-weight: bold; text-align: center;">
+                            Nigharshat Publishers
+                        </h2>
+                        
+                        <!-- Box 4 Content: Magazine product listings -->
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <!-- Item 1 -->
+                            <tr>
+                                <td style="width: 60%; vertical-align: top; padding: 8px; border-bottom: 1px solid #000000;">
+                                    <p style="font-size: 10px; line-height: 1.3; margin: 0;">
+                                        Get Sindh Politics news magzine daily which includes the latest news, analysis, and insights on the political landscape of Sindh. Price RS 5.00
+                                    </p>
+                                </td>
+                                <td style="width: 40%; vertical-align: middle; padding: 5px; border-bottom: 1px solid #000000; border-left: 1px solid #000000;">
+                                    <h2 style="background-color: #000000; color: #ffffff; border-bottom: 2px solid #000000; padding: 10px; margin: 0; font-size: 18px; font-weight: bold; text-align: center;">
+                            Sindh Politics
+                        </h2>
+                                </td>
+                            </tr>
+                            
+                            <!-- Item 2 -->
+                            <tr>
+                                <td style="width: 60%; vertical-align: top; padding: 8px; border-bottom: 1px solid #000000;">
+                                    <p style="font-size: 10px; line-height: 1.3; margin: 0;">
+                                                                                Get Punjab Politics news magzine daily which includes the latest news, analysis, and insights on the political landscape of Punjab. Price RS 5.00
+
+                                    </p>
+                                </td>
+                                <td style="width: 40%; vertical-align: middle; padding: 5px; border-bottom: 1px solid #000000; border-left: 1px solid #000000;">
+                                    <h2 style="background-color: #000000; color: #ffffff; border-bottom: 2px solid #000000; padding: 10px; margin: 0; font-size: 18px; font-weight: bold; text-align: center;">
+                            Punjab Politics
+                        </h2>
+                                </td>
+                            </tr>
+                            
+                            <!-- Item 3 -->
+                            <tr>
+                                <td style="width: 60%; vertical-align: top; padding: 8px; border-bottom: 1px solid #000000;">
+                                    <p style="font-size: 10px; line-height: 1.3; margin: 0;">
+                                        Get Daily Road Report news magzine daily which includes the latest news. Price RS 5.00
+                                    </p>
+                                </td>
+                                <td style="width: 40%; vertical-align: middle; padding: 5px; border-bottom: 1px solid #000000; border-left: 1px solid #000000;">
+                                    <h2 style="background-color: #000000; color: #ffffff; border-bottom: 2px solid #000000; padding: 10px; margin: 0; font-size: 18px; font-weight: bold; text-align: center;">
+                            Daily Road Report
+                        </h2>
+                                </td>
+                            </tr>
+                            
+                            <!-- Item 4 -->
+                            <tr>
+                                <td style="width: 60%; vertical-align: top; padding: 8px; border-bottom: 1px solid #000000;">
+                                    <p style="font-size: 10px; line-height: 1.3; margin: 0;">
+                                        Get Science news magzine daily which includes the latest news, analysis, and insights on the scientific developments. Price RS 5.00
+                                    </p>
+                                </td>
+                                <td style="width: 40%; vertical-align: middle; padding: 5px; border-bottom: 1px solid #000000; border-left: 1px solid #000000;">
+                                   <h2 style="background-color: #000000; color: #ffffff; border-bottom: 2px solid #000000; padding: 10px; margin: 0; font-size: 18px; font-weight: bold; text-align: center;">
+                           Science news
+                        </h2>
+                                </td>
+                            </tr>
+                            
+                            <!-- Item 5 -->
+                            <tr>
+                                <td style="width: 60%; vertical-align: top; padding: 8px;">
+                                    <p style="font-size: 10px; line-height: 1.3; margin: 0;">
+                                        Get Technology news magzine daily which includes the latest news, analysis, and insights on the technological developments. Price RS 5.00
+                                    </p>
+                                </td>
+                                <td style="width: 40%; vertical-align: middle; padding: 5px; border-left: 1px solid #000000;">
+                                    <h2 style="background-color: #000000; color: #ffffff; border-bottom: 2px solid #000000; padding: 10px; margin: 0; font-size: 18px; font-weight: bold; text-align: center;">
+                            Technology news
+                        </h2>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+                
+                <!-- BOX 5: Government Response (20% width) -->
+                <td style="width: 20%; vertical-align: top; padding-left: 5px;">
+                    <div style="border: 2px solid #000000;">
+                        <!-- Box 5 Headline -->
+                        <h2 style="background-color: #ffffff; border-bottom: 2px solid #000000; padding: 8px; margin: 0; font-size: 13px; font-weight: bold; text-align: center; line-height: 1.3;">
+                           President Yahya has appointed a commission, headed by a Supreme Court judge, to investigate the accident.
+                        </h2>
+                        <h3 style="text-align: center; font-size: 11px; margin: 5px 0;">A Pakistani delegation will depart for Poland today to attend the Deputy Foreign Minister's final rites.</h3>
+                        
+                        <!-- Content Area -->
+                        <div style="padding: 8px;">
+                            <!-- Top Text -->
+                            <p style="font-size: 9px; line-height: 1.3; text-align: justify; margin: 0 0 8px 0;">
+                                In the aftermath of the Karachi airport tragedy, the Pakistani government moved quickly to demonstrate both accountability and diplomatic respect. President Yahya Khan announced the appointment of a high-level inquiry commission headed by a Supreme Court judge to investigate the circumstances under which the Pakistan International Airlines vehicle had been able to penetrate security and ram the reception line. The decision reflected the gravity of the incident, which had not only claimed lives but also embarrassed the state during a foreign leader’s visit. At the same time, Islamabad sought to reassure Poland of its sorrow and solidarity. A special Pakistani delegation was scheduled to depart for Poland to attend the final rites of the slain Deputy Foreign Minister, Zygfryd Wolniak, symbolizing official mourning and the desire to preserve friendly relations between the two countries. The tragedy had shocked both nations and cast a shadow over what had been intended as a milestone in Pakistan–Poland diplomatic ties, compelling the government to combine investigation at home with gestures of condolence abroad.
+                            </p>
+                            
+                            <!-- Central Illustration -->
+                            <figure style="width: 100%; border: 2px solid #000000; margin: 8px 0; padding: 5px; box-sizing: border-box;">
+                                <img src="images/cartoon.jpg" alt="commission" style="width: 100%; height: 170px; border: 1px solid #000000; background-color: #cccccc; display: block;">
+                                <figcaption style="font-size: 9px; font-style: italic; text-align: center; margin-top: 5px;">
+                                    Commission
+                                </figcaption>
+                            </figure>
+                            
+                            <!-- Bottom Text -->
+                            
+                            
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+        <!-- End of secondary sections layout -->
+    </section>
+
+    <!-- FOOTER SECTION: Newspaper Information and Copyright -->
+    <footer style="margin-top: 15px; border-top: 3px solid #000000; padding: 15px; background-color: #e0e0e0; text-align: center;">
+        <p style="margin: 5px 0; font-size: 12px; font-weight: bold;">
+            AZAD - Daily Independent Newspaper
+        </p>
+        <p style="margin: 5px 0; font-size: 10px;">
+            Published Daily | Established 1947 | Independent News Source
+        </p>
+        <p style="margin: 5px 0; font-size: 10px;">
+            Editor: Muhammad Husssain | Contact: editor@azadnews.com | Phone: +92-021-58412341
+        </p>
+        <p style="margin: 5px 0; font-size: 9px; color: #666666;">
+            &copy; 1970 Azad Newspaper. All rights reserved. Printed and published in Pakistan.
+        </p>
+    </footer>
+
+</body>
+</html>
